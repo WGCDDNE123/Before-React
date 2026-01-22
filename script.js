@@ -39,7 +39,7 @@ operators.forEach(op => {
   })
 });
 
-//handle equals
+//handle equals button
 
 equalBtn.addEventListener("click", ()=>{
   if(!firstNumber || !secondNumber || !currentOperator) return; //handles equals button working..
