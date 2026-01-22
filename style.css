@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+  --main-color: black;
+  --btn-color: grey;
+  --symbol-button: orange;
+  --digit-button: rgb(55, 53, 53);
+  --digit-color: white;
+}
+
+body {
+  background-color: powderblue;
+  display: flex;
+  font-size: 2rem;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.container {
+  background: var(--main-color);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 12px;
+  width: 35%;
+  height: 90vh;
+  padding: 1.2rem;
+}
+
+#displayarea {
+  background-color: var(--main-color);
+  color: var(--digit-color);
+  height: 180px;
+  font-size: 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+
+  white-space: nowrap;        /* keep text on one line */
+  overflow-x: auto;           /* enable horizontal scroll */
+  overflow-y: hidden;         /* no vertical overflow */
+  text-align: right;          /* calculator-style alignment */
+  
+
+  grid-column: span 4;
+}
+
+.main{
+  font-size: 1.2rem;
+  color: var(--btn-color);
+}
+
+.num {
+  background-color: var(--digit-button);
+  color: var(--digit-color);
+  border-radius: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+.num:hover {
+  cursor: pointer;
+  background-color: var(--btn-color);
+}
+
+#special, .special {
+  background: var(--btn-color);
+  color: var(--main-color);
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.1s;
+}
+.special:hover, #special:hover {
+  background-color: var(--digit-color);
+}
+
+.operator {
+  background-color: var(--symbol-button);
+  color: var(--digit-color);
+  border-radius: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 1s;
+}
+.operator:hover {
+  background-color: var(--digit-color);
+  color: var(--main-color);
+}
+
+.zero{
+  grid-column: span 2;
+}
